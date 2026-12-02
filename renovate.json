@@ -9,12 +9,7 @@
         ]
     },
     "ignorePaths": [
-        "Dockerfile.v4-12",
-        "Dockerfile.v4-13",
-        "Dockerfile.v4-14",
-        "Dockerfile.v4-15",
-        "Dockerfile.v4-16",
-        "Dockerfile.v4-17",
-        "Dockerfile.v4-18"
+        "Dockerfile.v4-*",
+        "Dockerfile.v5-*"
     ]
 }

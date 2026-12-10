@@ -1,8 +1,8 @@
-VERSION ?= 4.5.1
-PREVIOUS_VERSION ?= 4.5.0
+VERSION ?= 4.5.2
+PREVIOUS_VERSION ?= 4.5.1
 USER_WORKLOAD_REPO ?= quay.io/redhat-user-workloads/cost-mgmt-dev-tenant/costmanagement-metrics-operator/costmanagement-metrics-operator-bundle
 REGISTRY_REPO ?= registry.redhat.io/costmanagement/costmanagement-metrics-operator-bundle
-REGISTRY_SHA ?= sha256:86a97ab9093a9a2290d3e51ce671c5f62dfcdd86dea9862d1f6c03c310980ae3
+REGISTRY_SHA ?= sha256:575f7f046adca6fc1b166fcb5a50bd1db43e8c5596d5025549dbb252684e8b6a
 
 PWD=$(shell pwd)
 OPERATOR_NAME=costmanagement-metrics-operator

@@ -1,0 +1,49 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: "lcouzens"
+  namespace: cost-mgmt-dev-tenant
+  name: costmanagement-metrics-operator-4.5.2-prod-1
+spec:
+  releasePlan: costmanagement-metrics-operator
+  snapshot: costmanagement-metrics-operator-20261214-143145-000
+  data:
+    releaseNotes:
+      type: RHSA
+      topic: "Cost Management Metrics Operator version 4.5.2 release."
+      cves:
+        - key: CVE-2026-97044
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+        - key: CVE-2026-97047
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+        - key: CVE-2026-97048
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+        - key: CVE-2026-97049
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+        - key: CVE-2026-97050
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+        - key: CVE-2026-97053
+          component: costmanagement-metrics-operator
+          packages:
+            - golang
+      references:
+        - https://access.redhat.com/security/updates/classification
+        - https://access.redhat.com/security/cve/CVE-2026-97044
+        - https://access.redhat.com/security/cve/CVE-2026-97047
+        - https://access.redhat.com/security/cve/CVE-2026-97048
+        - https://access.redhat.com/security/cve/CVE-2026-97049
+        - https://access.redhat.com/security/cve/CVE-2026-97050
+        - https://access.redhat.com/security/cve/CVE-2026-97053
+        - https://docs.redhat.com/en/documentation/cost_management_service/1-latest/html/getting_started_with_cost_management/steps-to-cost-management

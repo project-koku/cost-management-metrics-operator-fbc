@@ -1,0 +1,167 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-12-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-12
+  snapshot: costmanagement-metrics-operator-fbc-v4-12-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-13-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-13
+  snapshot: costmanagement-metrics-operator-fbc-v4-13-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-14-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-14
+  snapshot: costmanagement-metrics-operator-fbc-v4-14-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-15-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-15
+  snapshot: costmanagement-metrics-operator-fbc-v4-15-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-16-20261214-204949-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-16
+  snapshot: costmanagement-metrics-operator-fbc-v4-16-20261214-204949-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-17-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-17
+  snapshot: costmanagement-metrics-operator-fbc-v4-17-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-18-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-18
+  snapshot: costmanagement-metrics-operator-fbc-v4-18-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-19-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-19
+  snapshot: costmanagement-metrics-operator-fbc-v4-19-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-20-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-20
+  snapshot: costmanagement-metrics-operator-fbc-v4-20-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-21-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-21
+  snapshot: costmanagement-metrics-operator-fbc-v4-21-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v4-22-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v4-22
+  snapshot: costmanagement-metrics-operator-fbc-v4-22-20261214-204948-000
+
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: 'lcouzens'
+    release.appstudio.openshift.io/version: '4.5.2'
+    release.appstudio.openshift.io/sha: '80bc315812e3a92054f1e24f33ca6619423e8055'
+  name: costmanagement-metrics-operator-fbc-v5-0-20261214-204948-000-1
+  namespace: cost-mgmt-dev-tenant
+spec:
+  releasePlan: costmanagement-metrics-operator-fbc-v5-0
+  snapshot: costmanagement-metrics-operator-fbc-v5-0-20261214-204948-000

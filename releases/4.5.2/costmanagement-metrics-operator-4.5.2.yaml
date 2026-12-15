@@ -1,0 +1,169 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: "lcouzens"
+  namespace: cost-mgmt-dev-tenant
+  name: costmanagement-metrics-operator-4.5.2-prod-1
+spec:
+  releasePlan: costmanagement-metrics-operator
+  snapshot: costmanagement-metrics-operator-20261214-143145-000
+  data:
+    releaseNotes:
+      type: RHSA
+      topic: "Cost Management Metrics Operator version 4.5.2 release."
+      cves:
+        - key: CVE-2026-8674
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+        - key: CVE-2026-35190
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-42772
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-54872
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-54873
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-54875
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-72897
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-75804
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-75805
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-75806
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-77696
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-84784
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-84786
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-86805
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+        - key: CVE-2026-89092
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+        - key: CVE-2026-95619
+          component: costmanagement-metrics-operator
+          packages:
+            - libgcc
+        - key: CVE-2026-95690
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-95691
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-95692
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-95818
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+        - key: CVE-2026-102010
+          component: costmanagement-metrics-operator
+          packages:
+            - libgcc
+        - key: CVE-2026-107496
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+        - key: CVE-2026-114690
+          component: costmanagement-metrics-operator
+          packages:
+            - libgcc
+        - key: CVE-2026-114691
+          component: costmanagement-metrics-operator
+          packages:
+            - libgcc
+        - key: CVE-2026-121482
+          component: costmanagement-metrics-operator
+          packages:
+            - openssl
+            - openssl-libs
+      references:
+        - https://access.redhat.com/security/updates/classification
+        - https://access.redhat.com/security/cve/CVE-2026-8674
+        - https://access.redhat.com/security/cve/CVE-2026-35190
+        - https://access.redhat.com/security/cve/CVE-2026-42772
+        - https://access.redhat.com/security/cve/CVE-2026-54872
+        - https://access.redhat.com/security/cve/CVE-2026-54873
+        - https://access.redhat.com/security/cve/CVE-2026-54875
+        - https://access.redhat.com/security/cve/CVE-2026-72897
+        - https://access.redhat.com/security/cve/CVE-2026-75804
+        - https://access.redhat.com/security/cve/CVE-2026-75805
+        - https://access.redhat.com/security/cve/CVE-2026-75806
+        - https://access.redhat.com/security/cve/CVE-2026-77696
+        - https://access.redhat.com/security/cve/CVE-2026-84784
+        - https://access.redhat.com/security/cve/CVE-2026-84786
+        - https://access.redhat.com/security/cve/CVE-2026-86805
+        - https://access.redhat.com/security/cve/CVE-2026-89092
+        - https://access.redhat.com/security/cve/CVE-2026-95619
+        - https://access.redhat.com/security/cve/CVE-2026-95690
+        - https://access.redhat.com/security/cve/CVE-2026-95691
+        - https://access.redhat.com/security/cve/CVE-2026-95692
+        - https://access.redhat.com/security/cve/CVE-2026-95818
+        - https://access.redhat.com/security/cve/CVE-2026-102010
+        - https://access.redhat.com/security/cve/CVE-2026-107496
+        - https://access.redhat.com/security/cve/CVE-2026-114690
+        - https://access.redhat.com/security/cve/CVE-2026-114691
+        - https://access.redhat.com/security/cve/CVE-2026-121482
+        - https://docs.redhat.com/en/documentation/cost_management_service/1-latest/html/getting_started_with_cost_management/steps-to-cost-management

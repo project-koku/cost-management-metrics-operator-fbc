@@ -68,6 +68,8 @@ entries:
         replaces: costmanagement-metrics-operator.4.5.0
       - name: costmanagement-metrics-operator.4.5.2
         replaces: costmanagement-metrics-operator.4.5.1
+      - name: costmanagement-metrics-operator.4.6.0
+        replaces: costmanagement-metrics-operator.4.5.2
     name: stable
     package: costmanagement-metrics-operator
     schema: olm.channel
@@ -132,5 +134,7 @@ entries:
   - image: registry.redhat.io/costmanagement/costmanagement-metrics-operator-bundle@sha256:86a97ab9093a9a2290d3e51ce671c5f62dfcdd86dea9862d1f6c03c310980ae3
     schema: olm.bundle
   - image: registry.redhat.io/costmanagement/costmanagement-metrics-operator-bundle@sha256:ac9147a86e233dae2cf8955103e6a943b62fad7138b78ccdf06252461e29e5c7
+    schema: olm.bundle
+  - image: registry.redhat.io/costmanagement/costmanagement-metrics-operator-bundle@sha256:5a86d976f4a6a826182859acec75cb44e41d8a5e2425d3ca9016f26f34b20a20
     schema: olm.bundle
 schema: olm.template.basic

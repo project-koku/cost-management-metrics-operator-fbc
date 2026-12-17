@@ -1,0 +1,42 @@
+---
+apiVersion: appstudio.redhat.com/v1alpha1
+kind: Release
+metadata:
+  labels:
+    release.appstudio.openshift.io/author: "lbacciot"
+  namespace: cost-mgmt-dev-tenant
+  name: costmanagement-metrics-operator-4.6.0-prod-2
+spec:
+  releasePlan: costmanagement-metrics-operator
+  snapshot: costmanagement-metrics-operator-20261216-102654-000
+  data:
+    releaseNotes:
+      type: RHSA
+      topic: "Cost Management Metrics Operator version 4.6.0 release."
+      issues:
+        fixed:
+          - id: COST-8028
+            source: issues.redhat.com
+      cves:
+        - key: CVE-2026-133354
+          component: costmanagement-metrics-operator
+          packages:
+            - costmanagement-metrics-operator
+        - key: CVE-2026-136270
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+        - key: CVE-2026-84243
+          component: costmanagement-metrics-operator
+          packages:
+            - glibc
+            - glibc-common
+            - glibc-minimal-langpack
+      references:
+        - https://access.redhat.com/security/updates/classification
+        - https://access.redhat.com/security/cve/CVE-2026-133354
+        - https://access.redhat.com/security/cve/CVE-2026-136270
+        - https://access.redhat.com/security/cve/CVE-2026-84243
+        - https://docs.redhat.com/en/documentation/cost_management_service/1-latest/html/getting_started_with_cost_management/steps-to-cost-management

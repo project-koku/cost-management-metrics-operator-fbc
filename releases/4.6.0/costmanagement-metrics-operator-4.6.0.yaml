@@ -5,7 +5,7 @@ metadata:
   labels:
     release.appstudio.openshift.io/author: "lbacciot"
   namespace: cost-mgmt-dev-tenant
-  name: costmanagement-metrics-operator-4.6.0-prod-1
+  name: costmanagement-metrics-operator-4.6.0-prod-2
 spec:
   releasePlan: costmanagement-metrics-operator
   snapshot: costmanagement-metrics-operator-20261216-102654-000
@@ -16,8 +16,6 @@ spec:
       issues:
         fixed:
           - id: COST-8028
-            source: issues.redhat.com
-          - id: COST-8710
             source: issues.redhat.com
       cves:
         - key: CVE-2026-133354
